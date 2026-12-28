@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Excellent Restaurant Login</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #EEF2F6;
+            color: #1B263B;
+            text-align: center;
+        }
+
+        header {
+            background-color: #1B263B;
+            color: #FFFFFF;
+            padding: 20px;
+        }
+
+        header a {
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        header a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            color: #1B263B;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #415A77;
+            margin-top: 20px;
+        }
+
+        form {
+            background-color: #FFFFFF;
+            border: 2px solid #D4AF37;
+            border-radius: 12px;
+            width: 320px;
+            margin: 20px auto;
+            padding: 25px;
+            text-align: left;
+            box-shadow: 0 6px 15px rgba(27, 38, 59, 0.1);
+        }
+
+        label {
+            font-weight: bold;
+            color: #1B263B;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #B0BEC5;
+            border-radius: 6px;
+            box-sizing: border-box;
+            background-color: #F8FAFC;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #D4AF37;
+            color: #1B263B;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1B263B;
+            color: #FFFFFF;
+        }
+
+        .links a {
+            color: #415A77;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .links a:hover {
+            color: #D4AF37;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="incode.html">home</a>
+    </header>
+
+    <main>
+        <h1>Welcome back!</h1>
+        <p>login to delicious Restaurant</p>
+        <h2>Excellent Restaurant Login</h2>
+
+        <form action="#" method="post">
+            <h3 style="text-align: center; margin-top: 0;">Login</h3>
+
+            <label for="username">Username / Email:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <div class="links">
+            <a href="#">Forgot Password</a>
+            <br>
+            <a href="incode.html">Return to Home Page</a>
+        </div>
+    </main>
+
+</body>
+</html>

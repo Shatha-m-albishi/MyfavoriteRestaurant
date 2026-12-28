@@ -1,0 +1,157 @@
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #EEF2F6;
+            color: #1B263B;
+            text-align: center;
+        }
+
+        header {
+            background-color: #1B263B;
+            color: #FFFFFF;
+            padding: 25px;
+        }
+
+        .logo {
+            width: 130px;
+            height: 130px;
+            object-fit: contain;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #E0E1DD;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #D4AF37; 
+        }
+
+        main {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #1B263B;
+        }
+
+        form {
+            background-color: #FFFFFF;
+            border: 2px solid #D4AF37; 
+            border-radius: 12px;
+            width: 320px;
+            margin: 20px auto;
+            padding: 25px;
+            text-align: left;
+            box-shadow: 0 6px 15px rgba(27, 38, 59, 0.1);
+        }
+
+        label {
+            font-weight: bold;
+            color: #1B263B;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #B0BEC5;
+            border-radius: 6px;
+            box-sizing: border-box;
+            background-color: #F8FAFC;
+            color: #1B263B;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #D4AF37;
+            color: #1B263B;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #1B263B;
+            color: #FFFFFF;
+        }
+
+        .links a {
+            color: #415A77;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .links a:hover {
+            color: #D4AF37;
+            text-decoration: underline;
+        }
+
+        #offer {
+    background-color: #1B263B; 
+    color: #FFFFFF;  
+    padding: 25px;
+    border-radius: 12px;
+    margin: 30px auto;
+    width: 80%;
+}
+
+#offer h2 {
+    color: #D4AF37; 
+}
+table img,
+main img:not(.logo) {
+    width: 180px;       
+    height: 140px;      
+    object-fit :cover;  
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;  
+}
+
+.logo,
+header img {
+    width: 240px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+
+table img,
+main img:not(.logo) {
+    width: 300px;       
+    height: 225px;       
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    margin: 25px auto 15px;
+}
+
+main h3,
+.dish-title {
+    font-size: 26px;    
+    color: #1B263B;
+    margin: 10px 0 6px;
+}
+
+main p {
+    font-size: 20px;    
+    color: #415A77;
+    margin: 6px 0;
+    line-height: 1.6;
+}
